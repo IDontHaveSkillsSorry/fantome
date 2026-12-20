@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Fantôme">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3945"/><stop offset="1" stop-color="#101114"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d5dde5"/></linearGradient>
+    <clipPath id="c"><rect x="16" y="16" width="480" height="480" rx="112"/></clipPath>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#f)"/>
+  <g clip-path="url(#c)">
+    <path d="M130 250a126 126 0 0 1 252 0V396a31.5 31.5 0 0 0-63 0a31.5 31.5 0 0 0-63 0a31.5 31.5 0 0 0-63 0a31.5 31.5 0 0 0-63 0Z" fill="url(#g)"/>
+    <ellipse cx="211" cy="236" rx="21" ry="27" fill="#15181c"/><ellipse cx="301" cy="236" rx="21" ry="27" fill="#15181c"/>
+    <rect x="16" y="324" width="480" height="172" fill="#1d252d" fill-opacity=".58"/>
+    <rect x="16" y="324" width="480" height="3" fill="#fff" fill-opacity=".3"/>
+  </g>
+  <rect x="17.5" y="17.5" width="477" height="477" rx="110.500" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="3"/>
+</svg>
