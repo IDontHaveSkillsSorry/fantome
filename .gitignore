@@ -1,0 +1,10 @@
+target/
+Fantome-appli/
+
+# Installateur fabriqué par partage.ps1
+partage/
+
+# Réglages personnels (ville, applis) et journaux
+Fantome-reglages*.json
+fantome.json
+*.log
